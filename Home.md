@@ -12,15 +12,26 @@
 * [File Structure](https://github.com/marcorodas/UbuntuTips/wiki/Apache-Tomcat-Files-Location#tomcat-8)
 * [Custom Error Pages](https://github.com/marcorodas/UbuntuTips/wiki/Tomcat-Error-Pages)
 * JSP: Home `<a href="//${pageContext.request.serverName}">Home</a>`
-* [JSP: use declared variable in included page](https://github.com/marcorodas/UbuntuTips/wiki/JSP---Include---Variables)
+* [JSP: Use declared variable in included page](https://github.com/marcorodas/UbuntuTips/wiki/JSP---Include---Variables)
 ## MySql
 * Install `sudo apt install mysql-server`
 * Root password and more security configurations `mysql_secure_installation`
 * [Move a MySQL Data Directory to a New Location](https://www.digitalocean.com/community/tutorials/how-to-move-a-mysql-data-directory-to-a-new-location-on-ubuntu-18-04)
+
 ## Nodejs
 * Install `sudo apt install nodejs`
+
 ## Ubuntu
-* Version and codename `lsb_release -dc`
+* Version & codename `lsb_release -dc`
+* Kernel & hardware `uname -a`
+### History scroll
+`history | tac | less`
+```
+473  sudo vi /etc/xen/xend-config.sxp 
+474  cat /etc/default/grub 
+```
+Recall 474 with `!474`
+
 ## Utilities
 * [wget - Download files from the Web](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#wget---utility-for-download-files-from-the-web)
 * [hstr - Bash command history](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#hstr---bash-command-history---github-page)
@@ -32,9 +43,12 @@
 * [pstree - Shows the running processes as a tree](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#pstree---shows-the-running-processes-as-a-tree)
 * [df - Disk space usage](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#df---disk-space-usage)
 * [lsblk - List available block devices](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#lsblk---all-available-block-devices)
-* File.io: Upload  `curl -F "file=@test.txt" https://file.io` 
-* File.io: Response `{"success":true,"key":"2ojE41","link":"https://file.io/2ojE41","expiry":"14 days"}`
-* File.io: Download `wget -O test.txt https://file.io/2ojE41`
+
+### File.io 
+* Upload  `curl -F "file=@test.txt" https://file.io` 
+* Response `{"success":true,"key":"2ojE41","link":"https://file.io/2ojE41","expiry":"14 days"}`
+* Download `wget -O test.txt https://file.io/2ojE41`
+
 ## Markdown Language
 * [Quick Reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Full list of supported languages](https://support.codebasehq.com/articles/tips-tricks/syntax-highlighting-in-markdown)
