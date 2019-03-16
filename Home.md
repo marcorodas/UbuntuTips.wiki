@@ -17,7 +17,10 @@
 * Install `sudo apt install mysql-server`
 * Root password and more security configurations `mysql_secure_installation`
 * [Move a MySQL Data Directory to a New Location](https://www.digitalocean.com/community/tutorials/how-to-move-a-mysql-data-directory-to-a-new-location-on-ubuntu-18-04)
+## Nodejs
+* Install `sudo apt install nodejs`
 ## Utilities
+* [wget - Download files from the Web](https://github.com/marcorodas/UbuntuTips/wiki/Utilities/_edit#wget---utility-for-download-files-from-the-web)
 * [hstr - Bash command history](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#hstr---bash-command-history---github-page)
 * [multitail - Multiple logfiles monitor](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#multitail---multiple-logfiles-monitor)
 * [pydf - Space available on filesystems](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#pydf---space-available-on-filesystems)
