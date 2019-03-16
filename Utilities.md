@@ -12,6 +12,7 @@ wget -P documents/archives/ https://wordpress.org/latest.zip
 sudo add-apt-repository ppa:ultradvorka/ppa
 sudo apt update
 sudo apt install hstr
+hstr --show-configuration >> ~/.bashrc
 ```
 ![HSTR](https://raw.githubusercontent.com/dvorka/hstr/master/doc/hstr-v2.gif)
 ## multitail - Multiple logfiles monitor
