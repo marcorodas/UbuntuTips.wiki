@@ -132,8 +132,3 @@ Command | Description
 `ufw enable`| Turn it on
 `ufw disable`| Turn it off
 `ufw delete allow ssh`| Delete ssh rule
-
-## Markdown Language
-* [Quick Reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-* [Full list of supported languages](https://support.codebasehq.com/articles/tips-tricks/syntax-highlighting-in-markdown)
-* [Online IDE](https://stackedit.io/app)
