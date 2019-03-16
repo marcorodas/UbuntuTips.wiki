@@ -73,6 +73,8 @@ workers.tomcat_home=/usr/share/tomcat8
 ...
 workers.java_home=/usr/lib/jvm/java-8-openjdk-amd64
 ...
+workers.list=ajp13_worker
+...
 ```
 #### Enable Tomcat AJP:
 ```bash
@@ -81,6 +83,37 @@ sudo nano /etc/tomcat8/server.xml
 ###### Uncomment:
 ```xml
 <Connector port="8009" protocol="AJP/1.3" redirectPort="8443" />
+```
+#### Configure Apache Virtual Host:
+###### Check Virtual Host Configuration:
+```bash
+sudo apache2ctl -S
+```
+```
+Virtual Host Configuration:
+*:443 mydomain.com (/etc/apache2/sites-enabled/000-default-le-ssl.conf:2)
+*:80  mydomain.com (/etc/apache2/sites-enabled/000-default.conf:1)
+```
+###### Use mod_jk's JkMount directive:
+General structure of a JkMount directive: `JkMount <URL prefix> <Worker name>`
+```bash
+sudo nano /etc/apache2/sites-enabled/000-default-le-ssl.conf
+```
+```apacheconf
+<VirtualHost *:443>
+  ...
+  JkMount /*.jsp ajp13_worker
+  JKMount /myprefix* ajp13_worker  
+  ...
+</VirtualHost>
+```
+```bash
+apachectl configtest
+```
+#### Restart:
+```bash
+sudo service apache2 restart
+sudo service tomcat8 restart
 ```
 ## Markdown Language
 * [Quick Reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
