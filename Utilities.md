@@ -49,7 +49,7 @@ sudo pstree
 ```
 ![pstree](https://www.ochobitshacenunbyte.com/wp-content/uploads/2018/06/pstree-image-02.jpg)
 
-## df - Disk space usage
+## `df -Th` - Disk space usage
 -T print file system type  
 -h human readable
 ```bash
