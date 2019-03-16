@@ -1,4 +1,13 @@
-## hstr - Bash command history - [Github Page](https://github.com/dvorka/hstr)  
+## wget - Utility for download files from the Web
+-O : rename downloaded file
+```bash
+wget -O wordpress-install.zip https://wordpress.org/latest.zip
+```
+-P : directory top of the retrieval tree. Default '.'
+```bash
+wget -P documents/archives/ https://wordpress.org/latest.zip
+```
+## [hstr](https://github.com/dvorka/hstr) - Bash command history 
 ```bash
 sudo add-apt-repository ppa:ultradvorka/ppa
 sudo apt update
