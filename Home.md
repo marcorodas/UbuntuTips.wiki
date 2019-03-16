@@ -1,4 +1,5 @@
 ## Apache + Tomcat8 + HTTPS
+* Install `sudo apt install apache2 openjdk-8-jre tomcat8`
 * [Certbot For Apache](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#certbot-for-apache)
 * [Mod_jk: Apache Tomcat Connector](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#mod_jk-apache-tomcat-connector)
 * [UFW: Uncomplicated Firewall](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#ufw-uncomplicated-firewall)
@@ -10,12 +11,22 @@
 ## Tomcat
 * [File Structure](https://github.com/marcorodas/UbuntuTips/wiki/Apache-Tomcat-Files-Location#tomcat-8)
 * [Custom Error Pages](https://github.com/marcorodas/UbuntuTips/wiki/Tomcat-Error-Pages)
-* JSP Home `<a href="//${pageContext.request.serverName}">Home</a>`
+* JSP: Home `<a href="//${pageContext.request.serverName}">Home</a>`
+* [JSP: use declared variable in included page](https://github.com/marcorodas/UbuntuTips/wiki/JSP---Include---Variables)
 ## MySql
 * Install `sudo apt install mysql-server`
 * Root password and more security configurations `mysql_secure_installation`
 * [Move a MySQL Data Directory to a New Location](https://www.digitalocean.com/community/tutorials/how-to-move-a-mysql-data-directory-to-a-new-location-on-ubuntu-18-04)
 ## Utilities
+* [hstr - Bash command history](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#hstr---bash-command-history---github-page)
+* [multitail - Multiple logfiles monitor](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#multitail---multiple-logfiles-monitor)
+* [pydf - Space available on filesystems](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#pydf---space-available-on-filesystems)
+* [ncdu - NCurses Disk Usage](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#ncdu---ncurses-disk-usage)
+* [mc - Midnight commander file manager](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#mc---midnight-commander-file-manager)
+* [htop - An interactive process viewer for Unix](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#htop---an-interactive-process-viewer-for-unix)
+* [pstree - Shows the running processes as a tree](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#pstree---shows-the-running-processes-as-a-tree)
+* [df - Disk space usage](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#df---disk-space-usage)
+* [lsblk - List available block devices](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#lsblk---all-available-block-devices)
 * File.io: Upload  `curl -F "file=@test.txt" https://file.io` 
 * File.io: Response `{"success":true,"key":"2ojE41","link":"https://file.io/2ojE41","expiry":"14 days"}`
 * File.io: Download `wget -O test.txt https://file.io/2ojE41`
