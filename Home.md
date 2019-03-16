@@ -7,7 +7,7 @@
 ## Apache
 * [File Structure](https://github.com/marcorodas/UbuntuTips/wiki/Apache-Tomcat-Files-Location#apache)
 * [Custom Error Pages](https://www.digitalocean.com/community/tutorials/how-to-configure-apache-to-use-custom-error-pages-on-ubuntu-14-04)
-* [Fail2Ban](www.google.com) - `sudo apt install fail2ban` - Scans log files and bans IPs that show the malicious signs
+* [Fail2Ban](https://github.com/marcorodas/UbuntuTips/wiki/Fail2Ban) - `sudo apt install fail2ban` - Scans log files and bans IPs that show the malicious signs
 
 ## Tomcat
 * [File Structure](https://github.com/marcorodas/UbuntuTips/wiki/Apache-Tomcat-Files-Location#tomcat-8)
