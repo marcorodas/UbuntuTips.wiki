@@ -122,7 +122,6 @@ sudo service tomcat8 restart
 ufw reset
 ufw allow OpenSSH
 ufw allow 'Apache Full'
-ufw allow mysql
 ufw enable
 ```
 Command | Description
