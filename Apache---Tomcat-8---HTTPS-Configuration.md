@@ -1,8 +1,3 @@
-## Install Apache Tomcat 8
-```bash
-sudo apt install apache2 openjdk-8-jre tomcat8
-```
-
 ## Server Name For 'mydomain.com'
 ```bash
 sudo nano /etc/apache2/apache2.conf
