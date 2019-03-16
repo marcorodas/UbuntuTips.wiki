@@ -20,7 +20,7 @@
 ## Nodejs
 * Install `sudo apt install nodejs`
 ## Utilities
-* [wget - Download files from the Web](https://github.com/marcorodas/UbuntuTips/wiki/Utilities/_edit#wget---utility-for-download-files-from-the-web)
+* [wget - Download files from the Web](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#wget---utility-for-download-files-from-the-web)
 * [hstr - Bash command history](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#hstr---bash-command-history---github-page)
 * [multitail - Multiple logfiles monitor](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#multitail---multiple-logfiles-monitor)
 * [pydf - Space available on filesystems](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#pydf---space-available-on-filesystems)
