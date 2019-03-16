@@ -1,6 +1,10 @@
 ## Apache
+Web apps
 ```
 /var/www/html/
+```
+Configuration
+```
 /etc/apache2
 ├── apache2.conf
 └── sites-enabled
