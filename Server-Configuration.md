@@ -115,6 +115,25 @@ apachectl configtest
 sudo service apache2 restart
 sudo service tomcat8 restart
 ```
+***
+![UFW](http://4.bp.blogspot.com/-i7st_rO8uW4/VZ-TlypYMQI/AAAAAAAAF8U/GNY_Ctmyo_g/s1600/firewall%2Blogo.png)
+## UFW: Uncomplicated Firewall
+```
+ufw reset
+ufw allow OpenSSH
+ufw allow 'Apache Full'
+ufw allow mysql
+ufw enable
+```
+Command | Description
+--- | ---
+`ufw app list`| Show applications profiles that UFW knows about and can use
+`ufw reset`| Reset to default settings
+`ufw status verbose`| Check the status of UFW
+`ufw enable`| Turn it on
+`ufw disable`| Turn it off
+`ufw delete allow ssh`| Delete ssh rule
+
 ## Markdown Language
 * [Quick Reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Full list of supported languages](https://support.codebasehq.com/articles/tips-tricks/syntax-highlighting-in-markdown)
