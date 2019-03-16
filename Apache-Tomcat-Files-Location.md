@@ -1,5 +1,6 @@
 ## Apache
 ```
+/var/www/html/
 /etc/apache2
 ├── apache2.conf
 └── sites-enabled
