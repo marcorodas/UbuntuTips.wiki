@@ -48,7 +48,7 @@ df -Th
 ```
 ![df](https://www.maketecheasier.com/assets/uploads/2013/11/df-minus-h.jpg)
 
-## lsblk - All available block devices
+## lsblk - List available block devices
 ```bash
 lsblk
 ```
