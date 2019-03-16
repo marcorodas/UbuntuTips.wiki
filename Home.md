@@ -22,6 +22,9 @@
 ## Nodejs
 * Install `sudo apt install nodejs`
 
+## Java
+* JavaFx on top of other applications `stage.setAlwaysOnTop(true);`
+
 ## Ubuntu
 * Version & codename `lsb_release -dc`
 * Kernel & hardware `uname -a`
