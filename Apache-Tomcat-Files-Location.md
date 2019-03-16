@@ -2,6 +2,7 @@
 Web apps
 ```
 /var/www/html/
+└── index.html
 ```
 Configuration
 ```
@@ -10,6 +11,11 @@ Configuration
 └── sites-enabled
 	├── 000-default.conf
 	└── 000-default-le-ssl.conf
+```
+Log
+```
+/var/log/apache2
+└── error.log
 ```
 ## Tomcat 8
 ### CATALINA_HOME
