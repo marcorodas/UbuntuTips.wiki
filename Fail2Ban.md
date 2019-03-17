@@ -1,8 +1,11 @@
 ![fail2ban_logo](https://www.fail2ban.org/fail2ban_logo.png)  
 Scans log files and bans IPs that show the malicious signs. Version: `fail2ban-client version`  
+
+
+
 ## Configuring Fail2Ban to Monitor Apache Logs
 ### Configure jail.local
-Keeps `jail.conf` untouched. Copy as `jail.local` to override any settings. 
+Keep `jail.conf` untouched for future updates. Copy as `jail.local` to override settings. 
 ```bash
 sudo cp /etc/fail2ban/jail.conf /etc/fail2ban/jail.local
 sudo nano /etc/fail2ban/jail.local
