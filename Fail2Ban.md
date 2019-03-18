@@ -44,7 +44,7 @@ enabled  = true
 enabled  = true
 port     = http,https
 filter   = apache-auth
-logpath  = /var/log/apache*/*error.log
+logpath  = %(apache_error_log)s
 maxretry = 6
 ...
 ```
