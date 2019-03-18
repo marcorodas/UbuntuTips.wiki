@@ -27,6 +27,7 @@
 ## Ubuntu
 * Version & codename `lsb_release -dc`
 * Kernel & hardware `uname -a`
+* Public IP `curl ipinfo.io`
 * [Fail2Ban](https://github.com/marcorodas/UbuntuTips/wiki/Fail2Ban) - `sudo apt install fail2ban` - Scans log files and bans IPs that show the malicious signs
 ### History scroll
 `history | tac | less`
