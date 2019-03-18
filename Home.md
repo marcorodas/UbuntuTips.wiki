@@ -7,6 +7,9 @@
 ## Apache
 * [File Structure](https://github.com/marcorodas/UbuntuTips/wiki/Apache-Tomcat-Files-Location#apache)
 * [Custom Error Pages](https://www.digitalocean.com/community/tutorials/how-to-configure-apache-to-use-custom-error-pages-on-ubuntu-14-04)
+### Security
+* Edit `/etc/apache2/conf-enabled/security.conf`. Set/Add `ServerSignature Off` `ServerTokens Prod`. Restart `service apache2 restart`
+* [Fail2Ban](https://github.com/marcorodas/UbuntuTips/wiki#ubuntu)
 
 ## Tomcat
 * [File Structure](https://github.com/marcorodas/UbuntuTips/wiki/Apache-Tomcat-Files-Location#tomcat-8)
