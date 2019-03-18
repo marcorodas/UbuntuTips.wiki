@@ -55,7 +55,7 @@ fail2ban-client -d
 ```
 Jail Status
 ```bash
-fail2ban-client status ssh
+fail2ban-client status sshd
 ```
 Test a log line with regular expression
 ```bash
@@ -64,6 +64,18 @@ fail2ban-regex 'Jul 18 12:13:01 [1.2.3.4] authentication failed' '\[<HOST>\] aut
 Test a log file with filter
 ```bash
 fail2ban-regex /var/log/auth.log /etc/fail2ban/filter.d/sshd.conf
+```
+#### Check /var/log/daemon.log is generated
+```bash
+nano /etc/rsyslog.d/50-default.conf
+```
+Uncomment
+```
+daemon.*      -/var/log/daemon.log   
+```
+Restart rsyslog
+```
+service rsyslog restart
 ```
 ## Restart and parses the configuration files again
 ```bash
