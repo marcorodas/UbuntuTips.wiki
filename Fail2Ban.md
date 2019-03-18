@@ -19,7 +19,7 @@ Scans log files and bans IPs that show the malicious signs. Version: `fail2ban-c
 ├── jail.d
 │   └── *.conf      Aditional jails
 │   └── *.local     Aditional custom jails
-├── paths-*.conf    Common paths as action variables
+├── paths-*.conf    Common paths as action variables. Using python's string interpolation. %(variable)s
 └── jail.local      jail.conf customization
 
 ```
