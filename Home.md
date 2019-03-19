@@ -51,7 +51,7 @@ Recall 474 with `!474`
 * [Running a Command on a Remote Server](https://github.com/marcorodas/UbuntuTips/wiki/SSH-Essentials#running-a-single-command-on-a-remote-server)
 * [SSH Configuration](https://github.com/marcorodas/UbuntuTips/wiki/SSH-Essentials#ssh-remote-server-configuration)
 * [Keeping Connections Alive](https://github.com/marcorodas/UbuntuTips/wiki/SSH-Essentials#keeping-connections-alive)
-
+* [Copy files from/to Remote Server](https://github.com/marcorodas/UbuntuTips/wiki/SSH-Essentials#copy-files-fromto-remote-server)
 ## Utilities
 * [wget - Download files from the Web](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#wget---utility-for-download-files-from-the-web)
 * [hstr - Bash command history](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#hstr---bash-command-history---github-page)
