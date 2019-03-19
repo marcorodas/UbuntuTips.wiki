@@ -50,7 +50,7 @@ Edit `sudo nano /etc/ssh/sshd_config`, save and restart `sudo service ssh restar
 Configure the client to send a packet to the server every so often in order to avoid timeout.
 * Edit `nano ~/.ssh/config`
 * Define a section that will match all hosts: `Host *`
-* Set the ServerAliveInterval to "120" to send a packet to the server every two minutes.
+* Set the `ServerAliveInterval` to "120" to send a packet to the server every two minutes.
 * Save, close and restart `sudo service ssh restart`
 
 ## More info
