@@ -29,9 +29,11 @@
 * JavaFx on top of other applications `stage.setAlwaysOnTop(true);`
 
 ## Ubuntu
-* Version & codename `lsb_release -dc`
+* Version & codename `lsb_release -dc` lbs: linux standard base, -d: description, -c: codename
 * Kernel & hardware `uname -a`
 * Public IP `curl ipinfo.io`
+* Create User `adduser newuser`
+* Grant sudo privileges `usermod -aG sudo newuser` -aG: append to group
 * [Fail2Ban](https://github.com/marcorodas/UbuntuTips/wiki/Fail2Ban) - `sudo apt install fail2ban` - Scans log files and bans IPs that show the malicious signs
 ### History scroll
 `history | tac | less`
