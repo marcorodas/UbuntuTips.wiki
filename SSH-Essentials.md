@@ -42,6 +42,8 @@ The connection will immediately close afterwards.
 ## SSH Remote Server Configuration 
 Edit `sudo nano /etc/ssh/sshd_config`, save and restart `sudo service ssh restart`
 * Disabling Password Authentication: `PasswordAuthentication no`
+* Disabling Root Access: `PermitRootLogin no`
+* Limiting SSH Users: `AllowUsers user1 user2`
 * Changing the Port: Comment `#Port 22` and set new port `Port 4444` 
 
 ## Keeping Connections Alive
