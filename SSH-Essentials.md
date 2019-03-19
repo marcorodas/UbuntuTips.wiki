@@ -58,5 +58,11 @@ Host *
 ServerAliveInterval 120
 ```
 
+## Copy files from/to Remote Server
+* Local to Remote
+`scp /path/to/local/file remoteuser@host:/path/to/remote/destination`
+* Remote to Local
+`scp remoteuser@host:/path/to/remote/destination /path/to/local/file`
+
 ## More info
 [SSH Essentials DigitalOcean](https://www.digitalocean.com/community/tutorials/ssh-essentials-working-with-ssh-servers-clients-and-keys)
