@@ -51,11 +51,12 @@ Edit `sudo nano /etc/ssh/sshd_config`, save and restart `sudo service ssh restar
 * Changing the Port: Comment `#Port 22` and set new port `Port 4444` 
 
 ## Keeping Connections Alive
-Configure the client to send a packet to the server every so often in order to avoid timeout.
-* Edit `nano ~/.ssh/config`
-* Define a section that will match all hosts: `Host *`
-* Set the `ServerAliveInterval` to "120" to send a packet to the server every two minutes.
-* Save, close and restart `sudo service ssh restart`
+Configure the client to send a packet to the server every 2 minutes in order to avoid timeout.
+* Edit/Create `nano ~/.ssh/config`, save and restart `sudo service ssh restart`
+```bash
+Host *
+ServerAliveInterval 120
+```
 
 ## More info
 [SSH Essentials DigitalOcean](https://www.digitalocean.com/community/tutorials/ssh-essentials-working-with-ssh-servers-clients-and-keys)
