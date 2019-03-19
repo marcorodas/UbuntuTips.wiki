@@ -35,6 +35,10 @@ chmod -R go= ~/.ssh
 **Note:** public_key_string is the output from `cat ~/.ssh/id_rsa.pub`  
 `chmod -R go= ~/.ssh` removes all “group” and “other” permissions for `~/.ssh/`
 
+## Remove passphrase from private key
+Simply use: `ssh-keygen -p -f ~/.ssh/id_rsa`  
+Then provide your old and new passphrase (twice) at the prompts.
+
 ## Running a Single Command on a Remote Server
 From client use `ssh remoteuser@host command_to_run`
 The connection will immediately close afterwards.
