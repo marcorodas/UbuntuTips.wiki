@@ -10,6 +10,7 @@
 ### Security
 * Edit `/etc/apache2/conf-enabled/security.conf`. Set/Add `ServerSignature Off` `ServerTokens Prod`. Restart `service apache2 restart`
 * [Fail2Ban](https://github.com/marcorodas/UbuntuTips/wiki#ubuntu)
+* [mod_evasive](https://github.com/marcorodas/UbuntuTips/wiki/Apache-mod-evasive) `sudo apt install libapache2-mod-evasive`
 
 ## Tomcat
 * [File Structure](https://github.com/marcorodas/UbuntuTips/wiki/Apache-Tomcat-Files-Location#tomcat-8)
