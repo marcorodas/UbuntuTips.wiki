@@ -33,6 +33,7 @@
 * Kernel & hardware `uname -a`
 * Public IP `curl ipinfo.io`
 * Create User `adduser newuser`
+* Switch user `su -l newuser`
 * Grant sudo privileges `usermod -aG sudo newuser` -aG: append to group
 * [Fail2Ban](https://github.com/marcorodas/UbuntuTips/wiki/Fail2Ban) - `sudo apt install fail2ban` - Scans log files and bans IPs that show the malicious signs
 ### History scroll
