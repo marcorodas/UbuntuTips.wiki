@@ -1,11 +1,11 @@
 ## Apache + Tomcat8 + HTTPS
 * Install `sudo apt install apache2 openjdk-8-jre tomcat8`
-* [Certbot For Apache](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#certbot-for-apache)
 * [Mod_jk: Apache Tomcat Connector](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#mod_jk-apache-tomcat-connector)
-* [UFW: Uncomplicated Firewall](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#ufw-uncomplicated-firewall)
+* [UFW: Uncomplicated Firewall](https://github.com/marcorodas/UbuntuTips/wiki/Home#ubuntu)
 
 ## Apache
 * [File Structure](https://github.com/marcorodas/UbuntuTips/wiki/Apache-Tomcat-Files-Location#apache)
+* [Certbot For Apache](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#certbot-for-apache)
 * [Custom Error Pages](https://www.digitalocean.com/community/tutorials/how-to-configure-apache-to-use-custom-error-pages-on-ubuntu-14-04)
 ### Security
 * Edit `/etc/apache2/conf-enabled/security.conf`. Set/Add `ServerSignature Off` `ServerTokens Prod`. Restart `service apache2 restart`
@@ -35,6 +35,7 @@
 * Create User `adduser newuser`
 * Switch user `su -l newuser`
 * Grant sudo privileges `usermod -aG sudo newuser` -aG: append to group
+* [UFW: Uncomplicated Firewall](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#ufw-uncomplicated-firewall)
 * [Fail2Ban](https://github.com/marcorodas/UbuntuTips/wiki/Fail2Ban) - `sudo apt install fail2ban` - Scans log files and bans IPs that show the malicious signs
 ### History scroll
 `history | tac | less`
@@ -54,7 +55,7 @@ Recall 474 with `!474`
 * [Copy files from/to Remote Server](https://github.com/marcorodas/UbuntuTips/wiki/SSH-Essentials#copy-files-fromto-remote-server)
 ## Utilities
 * [wget - Download files from the Web](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#wget---utility-for-download-files-from-the-web)
-* [hstr - Bash command history](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#hstr---bash-command-history---github-page)
+* [hstr - Bash command history](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#hstr---bash-command-history---github-page)/
 * [multitail - Multiple logfiles monitor](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#multitail---multiple-logfiles-monitor)
 * [pydf - Space available on filesystems](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#pydf---space-available-on-filesystems)
 * [ncdu - NCurses Disk Usage](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#ncdu---ncurses-disk-usage)
