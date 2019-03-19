@@ -32,7 +32,7 @@ mkdir -p ~/.ssh
 echo public_key_string >> ~/.ssh/authorized_keys
 chmod -R go= ~/.ssh
 ```
-**Note:** public_key_string is the output from `cat ~/.ssh/id_rsa.pub`  
+**Note:** _public_key_string_ is the output from `cat ~/.ssh/id_rsa.pub`  
 `chmod -R go= ~/.ssh` removes all “group” and “other” permissions for `~/.ssh/`
 
 ## Remove passphrase from private key
