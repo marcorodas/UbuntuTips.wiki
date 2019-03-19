@@ -59,9 +59,9 @@ ServerAliveInterval 120
 ```
 
 ## Copy files from/to Remote Server
-* Local to Remote
+* Local to Remote  
 `scp /path/to/local/file remoteuser@host:/path/to/remote/destination`
-* Remote to Local
+* Remote to Local  
 `scp remoteuser@host:/path/to/remote/destination /path/to/local/file`
 
 ## More info
