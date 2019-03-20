@@ -71,7 +71,7 @@ Recall 474 with `!474`
 * [multitail - Multiple logfiles monitor](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#multitail---multiple-logfiles-monitor)
 * [pydf - Space available on filesystems](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#pydf---space-available-on-filesystems)
 * [ncdu - NCurses Disk Usage](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#ncdu---ncurses-disk-usage)
-* [mc - Midnight commander file manager](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#mc---midnight-commander-file-manager)
+* [mc - Midnight commander file manager](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#mc---midnight-commander-file-manager) [Tutorial](http://www.trembath.co.za/mctutorial.html)
 * [htop - An interactive process viewer for Unix](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#htop---an-interactive-process-viewer-for-unix)
 * [pstree - Shows the running processes as a tree](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#pstree---shows-the-running-processes-as-a-tree)
 * [df - Disk space usage](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#df---disk-space-usage)
