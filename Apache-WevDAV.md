@@ -40,7 +40,7 @@ sudo chown www-data:www-data /etc/apache2/users.password
 DavLockDB /var/www/DavLock # DAV Lock database. The file does not need to be created.
 <VirtualHost ....>
 ...
-        Alias /webdav /var/www/webdav # Maps requests from http://your.server/webdav to the /var/www/webdav
+        Alias /webdav_folder /var/www/webdav # Maps requests from http://your.server/webdav_folder to the /var/www/webdav
         <Directory /var/www/webdav>   # Enable WebDAV for the /var/www/webdav folder.
             DAV On
             AuthType Digest
@@ -48,7 +48,7 @@ DavLockDB /var/www/DavLock # DAV Lock database. The file does not need to be cre
             AuthUserFile /etc/apache2/users.password
             Require valid-user
         </Directory>
-        <Location /expedientes/>
+        <Location /webdav_folder/>
             Requiere user user1 user2
         </Location>
 </VirtualHost>
