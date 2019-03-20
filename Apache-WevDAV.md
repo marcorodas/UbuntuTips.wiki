@@ -49,7 +49,7 @@ DavLockDB /var/www/DavLock # DAV Lock database. The file does not need to be cre
             Require valid-user
         </Directory>
         <Location "/webdav_folder">
-            Requiere user user1 user2
+            Require user user1 user2
         </Location>
 </VirtualHost>
 ...
