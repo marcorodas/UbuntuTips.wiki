@@ -48,6 +48,9 @@ DavLockDB /var/www/DavLock # DAV Lock database. The file does not need to be cre
             AuthUserFile /etc/apache2/users.password
             Require valid-user
         </Directory>
+        <Location /expedientes/>
+            Requiere user user1 user2
+        </Location>
 </VirtualHost>
 ...
 ```
