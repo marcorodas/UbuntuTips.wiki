@@ -8,6 +8,15 @@
 * [Certbot For Apache](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#certbot-for-apache)
 * [WebDAV](https://github.com/marcorodas/UbuntuTips/wiki/Apache-WevDAV)
 * [Custom Error Pages](https://www.digitalocean.com/community/tutorials/how-to-configure-apache-to-use-custom-error-pages-on-ubuntu-14-04)
+* Redirect the root to a subdirectory `sudo nano /etc/apache2/sites-enabled/000-default-le-ssl.conf`
+```xml
+<VirtualHost ...>
+    <Directory "/">
+         RedirectMatch ^/$ /sample/
+    </Directory>
+</VirtualHost>
+```
+
 ### Security
 * Edit `/etc/apache2/conf-enabled/security.conf`. Set/Add `ServerSignature Off` `ServerTokens Prod`. Restart `service apache2 restart`
 * [Fail2Ban](https://github.com/marcorodas/UbuntuTips/wiki#ubuntu)
