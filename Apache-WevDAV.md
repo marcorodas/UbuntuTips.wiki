@@ -19,7 +19,7 @@ sudo setfacl -Rdm user:tomcat8:rwx /var/www/webdav/subdir2
 ```
 
 3. Digest Authentication
-Generate the file `users.password` that stores the passwords for the users. The **ream** field acts as a namespace for the users. We will use webdav as our realm. 
+Generate the file `users.password` that stores the passwords for the users. The **ream** field acts as a namespace for the users. We will use _webdav_ as our realm. 
 ```bash
 # Dependencies needed to generate the digest file
 sudo apt-get install apache2-utils 
