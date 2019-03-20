@@ -1,12 +1,21 @@
 Web Distributed Authoring and Versioning (WebDAV) is an extension of the Hypertext Transfer Protocol (HTTP).
-1. Enable WebDAV modules (**dav, dav_fs**) and config directory
+1. Enable WebDAV modules (**dav, dav_fs**) `sudo a2enmod dav && sudo a2enmod dav_fs`
+2. Config shared directory
 ```bash
-sudo a2enmod dav
-sudo a2enmod dav_fs
-
-# Prepare the directory to share
+# Create root directory to share
 sudo mkdir /var/www/webdav 
-sudo chown -R www-data:www-data /var/www/ 
+# Set permission to apache user 
+sudo chown -R www-data:www-data /var/www/webdav
+
+# Prepare subdirectories to share
+sudo mkdir /var/www/webdav/subdir1 
+sudo mkdir /var/www/webdav/subdir2 
+# Set permission to apache user 
+sudo setfacl -Rdm user:www-data:rwx /var/www/webdav/subdir1
+sudo setfacl -Rdm user:www-data:rwx /var/www/webdav/subdir2
+# Set permission to another server user (e.g. tomcat8)
+sudo setfacl -Rdm user:tomcat8:rwx /var/www/webdav/subdir1
+sudo setfacl -Rdm user:tomcat8:rwx /var/www/webdav/subdir2
 ```
 
 3. Digest Authentication
@@ -24,7 +33,9 @@ sudo htdigest /etc/apache2/users.password webdav user2
 sudo chown www-data:www-data /etc/apache2/users.password  
 ```
 
-4. Edit the site configuration file (000-default.conf or 000-default-le-ssl.conf)
+4. Edit the site configuration file  
+`sudo nano /etc/apache2/sites-enabled/000-default.conf` or  
+`sudo nano /etc/apache2/sites-enabled/000-default-le-ssl.conf` (for TLS: Transport Layer Security)
 ```apacheconf
 DavLockDB /var/www/DavLock # DAV Lock database. The file does not need to be created.
 <VirtualHost ....>
@@ -46,12 +57,4 @@ DavLockDB /var/www/DavLock # DAV Lock database. The file does not need to be cre
 ...
 umask 002 # Create files with 660 and folders with 700
 ```
-7. Set permission to apache user and other servers users (e.g. tomcat8) to manual created subdirs 
-```bash
-cd /var/www/webdav
-sudo setfacl -Rdm user:www-data:rwx subdir1
-sudo setfacl -Rdm user:tomcat8:rwx subdir1
-sudo setfacl -Rdm user:www-data:rwx subdir2
-sudo setfacl -Rdm user:tomcat8:rwx subdir2
-```
-8. Restart `sudo service apache2 restart`
+7. Restart `sudo service apache2 restart`
