@@ -55,7 +55,8 @@ DavLockDB /var/www/DavLock # DAV Lock database. The file does not need to be cre
 ...
 ```
 5. Enable digest module `sudo a2enmod auth_digest`
-6. Edit config apache file/directory creation permission 
+6. Edit config apache file/directory creation permission
+`sudo nano /etc/apache2/envvars`
 ```properties
 ...
 umask 002 # Create files with 660 and folders with 700
