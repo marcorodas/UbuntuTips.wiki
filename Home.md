@@ -35,6 +35,9 @@
 * [Root Pass Reset](https://github.com/marcorodas/UbuntuTips/wiki/MySql-Configuration#reset-root-pass)
 * Full Backup `sudo mysqldump -u USER -pPASS -h host -Pport dbname -R > dbname_dump.sql`
 * Restore `mysql -u USER -pPASS -h host -Pport dbname < dbname_dump.sql`
+* List users `SELECT User, Host FROM mysql.user;`
+* User creation `CREATE USER 'user_name'@'%' IDENTIFIED WITH mysql_native_password BY 'user_pass';`
+* Grant user privileges `GRANT ALL PRIVILEGES ON db_name.* TO 'user_name'@'%' IDENTIFIED WITH mysql_native_password BY 'user_pass';`
 * Allow MySQL connections through firewall `sudo ufw allow mysql` or `sudo ufw allow custom_port`
 * [Move a MySQL Data Directory to a New Location](https://www.digitalocean.com/community/tutorials/how-to-move-a-mysql-data-directory-to-a-new-location-on-ubuntu-18-04)
 
