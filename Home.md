@@ -33,6 +33,7 @@
 * Root password and more security configurations `mysql_secure_installation`
 * [Change Default Port (3360)](https://github.com/marcorodas/UbuntuTips/wiki/MySql-Configuration#change-default-port-3360)
 * [Root Pass Reset](https://github.com/marcorodas/UbuntuTips/wiki/MySql-Configuration#reset-root-pass)
+* [Root access from all hosts](https://github.com/marcorodas/UbuntuTips/wiki/MySql-Configuration#root-access-from-all-hosts)
 * Full Backup `sudo mysqldump -u USER -pPASS -h host -Pport dbname -R > dbname_dump.sql`
 * Restore `mysql -u USER -pPASS -h host -Pport dbname < dbname_dump.sql`
 * List users `SELECT User, Host FROM mysql.user;`
