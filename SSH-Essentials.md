@@ -40,7 +40,8 @@ Simply use: `ssh-keygen -p -f ~/.ssh/id_rsa`
 Then provide your old and new passphrase (twice) at the prompts.
 
 ## Running a Single Command on a Remote Server
-From client use `ssh remoteuser@host command_to_run`
+From client use `ssh -t remoteuser@host "command_to_run"`  
+`-t` used for interactive shell   
 The connection will immediately close afterwards.
 
 ## SSH Remote Server Configuration 
