@@ -35,7 +35,7 @@
 * [Root Pass Reset](https://github.com/marcorodas/UbuntuTips/wiki/MySql-Configuration#reset-root-pass)
 * Full Backup `sudo mysqldump -u USER -pPASS -h host -Pport dbname -R > dbname_dump.sql`
 * Restore `mysql -u USER -pPASS -h host -Pport < dbname_dump.sql`
-* Allow MySQL connections through firewall `sudo ufw allow mysql`
+* Allow MySQL connections through firewall `sudo ufw allow mysql` or `sudo ufw allow custom_port`
 * [Move a MySQL Data Directory to a New Location](https://www.digitalocean.com/community/tutorials/how-to-move-a-mysql-data-directory-to-a-new-location-on-ubuntu-18-04)
 
 ## Nodejs
