@@ -8,7 +8,7 @@
 * [Certbot For Apache](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#certbot-for-apache)
 * [WebDAV](https://github.com/marcorodas/UbuntuTips/wiki/Apache-WevDAV)
 * [Custom Error Pages](https://www.digitalocean.com/community/tutorials/how-to-configure-apache-to-use-custom-error-pages-on-ubuntu-14-04)
-* Redirect the root to a subdirectory `sudo nano /etc/apache2/sites-enabled/000-default-le-ssl.conf`
+* Redirect the root to a subdirectory   `sudo nano /etc/apache2/sites-enabled/000-default-le-ssl.conf`
 ```xml
 <VirtualHost ...>
     <Directory "/">
@@ -27,10 +27,12 @@
 * [Custom Error Pages](https://github.com/marcorodas/UbuntuTips/wiki/Tomcat-Error-Pages)
 * JSP: Home `<a href="//${pageContext.request.serverName}">Home</a>`
 * [JSP: Use declared variable in included page](https://github.com/marcorodas/UbuntuTips/wiki/JSP---Include---Variables)
+
 ## MySql
 * Install `sudo apt install mysql-server`
 * Root password and more security configurations `mysql_secure_installation`
-* [Root Pass Reset](https://github.com/marcorodas/UbuntuTips/wiki/MySql-Reset-Root-Pass)
+* [Change Default Port (3360)](https://github.com/marcorodas/UbuntuTips/wiki/MySql-Configuration#change-default-port-3360)
+* [Root Pass Reset](https://github.com/marcorodas/UbuntuTips/wiki/MySql-Configuration#reset-root-pass)
 * Full Backup `sudo mysqldump -u USER -pPASS -h host -Pport dbname -R > dbname_dump.sql`
 * Restore `mysql -u USER -pPASS -h host -Pport < dbname_dump.sql`
 * [Move a MySQL Data Directory to a New Location](https://www.digitalocean.com/community/tutorials/how-to-move-a-mysql-data-directory-to-a-new-location-on-ubuntu-18-04)
