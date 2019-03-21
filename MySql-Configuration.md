@@ -3,8 +3,11 @@ Edit `sudo nano /etc/mysql/mysql.conf.d/mysqld.cnf`
 ```properties
 port = 3360 # Change 3360 with custom port number
 ```
-```bash
-sudo service mysql start
+`sudo service mysql start`
+### Check Port 
+`sudo mysql -p`
+```sql
+SHOW GLOBAL VARIABLES LIKE 'PORT';
 ```
 ## Reset Root Pass 
 ```bash
