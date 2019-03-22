@@ -16,7 +16,8 @@ sudo setfacl -Rdm user:www-data:rwx /var/www/webdav/subdir2
 # Set permission to another server user (e.g. tomcat8)
 sudo setfacl -Rdm user:tomcat8:rwx /var/www/webdav/subdir1
 sudo setfacl -Rdm user:tomcat8:rwx /var/www/webdav/subdir2
-# To see folder permission recursively use: sudo getfacl -R /var/www/webdav/subdir2
+# To see folder permission recursively use: 
+# sudo getfacl -R /var/www/webdav/subdir2
 ```
 
 3. Digest Authentication
