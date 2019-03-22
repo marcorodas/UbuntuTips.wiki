@@ -76,6 +76,10 @@ Recall 474 with `!474`
 * [SSH Configuration](https://github.com/marcorodas/UbuntuTips/wiki/SSH-Essentials#ssh-remote-server-configuration)
 * [Keeping Connections Alive](https://github.com/marcorodas/UbuntuTips/wiki/SSH-Essentials#keeping-connections-alive)
 * [Copy files from/to Remote Server](https://github.com/marcorodas/UbuntuTips/wiki/SSH-Essentials#copy-files-fromto-remote-server)
+
+## Git
+* [Change Remote URLs from HTTPS to SSH](https://medium.com/@haydar_ai/learning-how-to-git-using-ssh-instead-of-https-91f09cff72de#0673)
+
 ## Utilities
 * [wget - Download files from the Web](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#wget---utility-for-download-files-from-the-web)
 * [hstr - Bash command history](https://github.com/marcorodas/UbuntuTips/wiki/Utilities#hstr---bash-command-history---github-page)/
