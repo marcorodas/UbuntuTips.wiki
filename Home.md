@@ -57,9 +57,11 @@
 * Switch user `su -l newuser`
 * Grant sudo privileges `usermod -aG sudo newuser` -aG: append to group
 * Change recursively folder owner `sudo chown -R myuser:mygroup /path/to/folder`
+* Elinks - WWW Browser: `sudo apt install elinks` 
 * [tmux](https://lukaszwrobel.pl/blog/tmux-tutorial-split-terminal-windows-easily/) (terminal multiplexer) It enables a number of terminals to be created, accessed, and controlled from a single screen. Use `Ctrl+b "` to split pane horizontally. Use `Ctrl+b %` to split pane vertically. Use `Ctrl+b arrowkey` to switch pane. Use `Ctrl+b+arrowkey` to resize pane. Use `Ctrl+d` to close a pane. 
 * [UFW: Uncomplicated Firewall](https://github.com/marcorodas/UbuntuTips/wiki/Apache---Tomcat-8---HTTPS-Configuration#ufw-uncomplicated-firewall)
 * [Fail2Ban](https://github.com/marcorodas/UbuntuTips/wiki/Fail2Ban) - `sudo apt install fail2ban` - Scans log files and bans IPs that show the malicious signs
+
 ### History scroll
 `history | tac | less`
 ```
