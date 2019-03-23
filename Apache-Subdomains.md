@@ -8,7 +8,7 @@
 </VirtualHost>
 ```
 * Replace xxx.xxx.xxx.xxx with your IP
-* Replace $HOST with another url (absolute "http://xxxx/yyy" or relative "/yyy")
+* Replace $HOST with another url (absolute "http://xxxx/yyy/" or relative "/yyy/")
 * Check config is OK `sudo apachectl configtest`
 * `sudo a2ensite direct`
 * Check site is enabled `sudo apachectl -S`
